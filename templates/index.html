@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ArtisanAI — Story Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ArtisanAI — Story Generator</h1>
+      <p>Enter product details, generate a story, edit it and publish. Your post appears in the gallery below.</p>
+    </header>
+
+    <section class="card">
+      <form id="craftForm" enctype="multipart/form-data" onsubmit="return false;">
+        <div class="grid">
+          <div>
+            <label>Product Name</label>
+            <input name="productName" required placeholder="e.g., Hand-carved Brass Elephant">
+          </div>
+          <div>
+            <label>Craft Type</label>
+            <input name="craftType" placeholder="e.g., Metalwork">
+          </div>
+        </div>
+
+        <label>Materials</label>
+        <input name="materials" placeholder="e.g., recycled brass, natural patina">
+
+        <label>Inspiration & Story (short)</label>
+        <textarea name="inspiration" rows="2" placeholder="What inspired this piece?"></textarea>
+
+        <div class="grid">
+          <div>
+            <label>Target Audience</label>
+            <input name="audience" placeholder="e.g., collectors, home decorators">
+          </div>
+          <div>
+            <label>Price (INR)</label>
+            <input name="price" placeholder="e.g., 1200">
+          </div>
+        </div>
+
+        <div class="grid">
+          <div>
+            <label>Language</label>
+            <select name="language"><option>English</option></select>
+          </div>
+          <div>
+            <label>Tone</label>
+            <select name="tone"><option>Warm & Personal</option><option>Elegant & Minimal</option></select>
+          </div>
+        </div>
+
+        <label>Upload Image (optional)</label>
+        <input type="file" name="image" accept="image/*">
+
+        <div style="margin-top:12px">
+          <button id="generateBtn" class="btn primary">⚡ Generate AI Story</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>Generated (Editable)</h2>
+      <label>Story</label>
+      <textarea id="story" rows="6"></textarea>
+      <label>Description</label>
+      <textarea id="description" rows="3"></textarea>
+      <label>Meet the Artisan</label>
+      <textarea id="artisan" rows="3"></textarea>
+      <label>Tags (comma separated)</label>
+      <input id="tags">
+      <div style="margin-top:12px">
+        <button id="publishBtn" class="btn success">⬆ Publish</button>
+        <button id="cancelBtn" class="btn">Cancel</button>
+        <span id="status" class="status"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Latest Posts</h2>
+      <div id="postsList" class="posts"></div>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "20250828171417080083",
+    "productName": "resin",
+    "price": "1200",
+    "story": "Creating these resin pieces began as a way to channel my energy and express myself creatively.  It all started with a simple idea, and the unwavering encouragement of a dear friend.  Their belief in me spurred me on, pushing me to experiment with different colors, shapes, and techniques.  Each pour is a journey, a blend of anticipation and excitement as the resin flows and cures, revealing its unique patterns and depths.  I find immense satisfaction in transforming simple chemical epoxy into something beautiful and meaningful.  I hope these pieces bring you the same joy and sense of wonder that they bring me, and maybe even inspire you to create something beautiful too.  Remember, creating is a gift, and sharing it is even better. This collection is made with that belief at heart.",
+    "description": "These unique resin handicrafts are made with chemical epoxy, creating beautiful and mesmerizing pieces. Perfect for adding a touch of modern art to any space. Each piece is handmade, ensuring a unique and one-of-a-kind design.",
+    "artisan": "Hi, I'm the artist behind these resin pieces!  I'm a young creative who loves experimenting with different art forms.  My friend's encouragement inspired me to start creating with resin, and I've been hooked ever since.  I pour my heart into every piece, hoping to capture unique moments and convey positive emotions through these captivating designs.  I believe art should be accessible to everyone, and I love making pieces that bring joy to others.",
+    "tags": [
+      "resin art",
+      "handmade",
+      "youth",
+      "epoxy resin",
+      "craft"
+    ],
+    "image": "/static/uploads/20250828171417074215_mansita.png",
+    "createdAt": "2025-08-28T17:14:17.080083Z"
+  },
+  {
+    "id": "20250828171116145496",
+    "productName": "resin",
+    "price": "350",
+    "story": "Creating these resin pieces began with a simple idea sparked by my friend.  They loved unique, vibrant accessories, and I wanted to make something truly special just for them.  I started experimenting with different chemical compounds, fascinated by how the resin could capture light and color in such beautiful, unexpected ways.  Each pour is a unique adventure, a moment where I hold my breath and watch the colors swirl and blend, revealing hidden patterns.  It's a meditative process for me, a chance to connect with my creativity and pour my heart into every piece. I hope these handcrafted pieces bring you as much joy as they bring me in creating them.  It's more than just resin; it's a piece of my journey, shared with you.",
+    "description": "These unique resin handicrafts are perfect for young people looking for eye-catching accessories. Each piece is individually handcrafted with vibrant colors and captivating designs. Show your unique style with this one-of-a-kind resin creation.  Lightweight and durable, it's the perfect blend of art and everyday wear.",
+    "artisan": "Hi, I'm the artisan behind these resin creations! I'm a young artist with a passion for bringing vibrant colors and unique designs to life. I love experimenting with different techniques and materials to create truly one-of-a-kind pieces. When I'm not creating, you can find me exploring new art forms or spending time with friends and family. My inspiration comes from the world around me, and I hope my art brings a little bit of that joy to your life.",
+    "tags": [
+      "resin",
+      "handcrafted",
+      "youth",
+      "accessories",
+      "unique"
+    ],
+    "image": null,
+    "createdAt": "2025-08-28T17:11:16.145496Z"
+  }
+]
